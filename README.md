@@ -42,6 +42,16 @@ Drop files onto the widget, or use its menu to choose a device and open transfer
 
 <img src="docs/screenshots/floating-widget-menu.png" alt="KiwiDrop floating desktop widget and menu" width="300">
 
+### Shared clipboard
+
+KiwiDrop 0.8.8 adds shared clipboard support between paired Windows and Linux desktop devices. Copy text or an image on one device, then paste it on the other using the target application's normal paste command.
+
+Open **Settings → Shared clipboard** on both devices, select the paired device, enable the required sending/receiving directions and content types, then apply the settings. Clipboard sharing is off by default. Only new copies made after enabling it are shared; existing clipboard contents and clipboard history are not sent.
+
+Text is limited to 256 KB and PNG images to 4 MB. Both devices need a graphical session; Android and headless services do not support this feature. Wayland desktops may restrict background clipboard access. In Linux terminals, use the terminal's copy/paste shortcuts, commonly **Ctrl+Shift+C / Ctrl+Shift+V**.
+
+Clipboard contents can include passwords or other private information, so enable sharing only between devices you trust. Clipboard history is not stored on disk. Use the clipboard settings to disable sharing when no longer needed.
+
 ### Device map
 
 See paired computers, phones, and Linux boards with their local IP and connection status. Right-click a device to send a file, pair again, request an update, or remove it. Zoom and **Fit all** keep the map readable.
